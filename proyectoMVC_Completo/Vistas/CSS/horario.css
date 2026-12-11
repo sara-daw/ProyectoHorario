@@ -1,0 +1,70 @@
+.contenedor-horario {
+    width: 96%;
+    margin: 25px auto;
+    overflow-x: auto;
+}
+.tabla-horario {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: #fff;
+}
+.tabla-horario th,
+.tabla-horario td {
+    border: 1px solid #777;
+    padding: 10px 8px;
+    text-align: left;
+    vertical-align: top;
+}
+.tabla-horario thead th {
+    text-align: center;
+    background: #e8e8e8;
+}
+.tabla-horario .columna-hora {
+    width: 125px;
+    background: #f1f1f1;
+    text-align: center;
+    vertical-align: middle;
+}
+.columna-hora span,
+.columna-hora small {
+    display: block;
+}
+.columna-hora small {
+    margin-top: 5px;
+    font-weight: normal;
+}
+.tabla-horario td {
+    height: 75px;
+    width: 17%;
+}
+.contenido-clase strong,
+.contenido-clase span {
+    display: block;
+    margin-bottom: 5px;
+}
+.contenido-clase strong {
+    text-transform: uppercase;
+}
+.contenido-clase span {
+    font-size: 0.9em;
+}
+.sin-clase {
+    color: #aaa;
+}
+.fila-recreo th {
+    text-align: center;
+    vertical-align: middle;
+    background: #f5e8b8;
+    padding: 9px;
+}
+.mensaje-horario {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 14px;
+    border-radius: 6px;
+    background: #e5f3e8;
+    color: #205b2b;
+    text-align: center;
+}
